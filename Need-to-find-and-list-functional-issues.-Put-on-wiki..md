@@ -1,1 +1,1 @@
-Welcome
+The functional issue is the game does not end well. Which means the game over mode does not come out. When the snake eat the tail or meet the obstacle, the game suddenly exit and there is no instruction or notice that the game is over and also the points. 
