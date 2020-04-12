@@ -1,0 +1,2 @@
+The snake game will start automatically with a 450x880 board. It is a console game where the player has to control the snake to eat food (“@”) and avoid from hitting the obstacles ("=") which will occur randomly in different coordinates. The body length of the snake will increase when the snake eats the food; however, the snake will die (end game) if the snake hits the surroundings obstacles (“=”) or accidentally eats its body. The score of the player will be recorded and displayed on the screen on the console once the game is over.
+
