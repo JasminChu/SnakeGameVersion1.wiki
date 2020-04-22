@@ -2,4 +2,4 @@ The functional issue is the game does not end well. Which means the game over mo
 
 The solution to solve the game over method which do not show out is at the game over code, adding one more coding which is notify the user if they want to exit the game press a button "q". If the user press it, using a if-else method to read the input of the user. If it is q, then the game will close immediately.
 
-The another solution to solve the food position far away is either setting the speed of the snake become faster or smaller the console window of the game.
+The another solution to solve the food position far away is either setting the speed of the snake become faster or smaller the console window of the game. 
